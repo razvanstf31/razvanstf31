@@ -14,4 +14,4 @@
 
 <br>
 
-<img src="./assets/stack.svg" width="100%" alt="Stack: TypeScript, JavaScript, React, Next.js, Node.js, Tailwind, Python, C++, SQL, Supabase, Git, Vercel">
+<img src="./assets/stack.svg" width="100%" alt="What I work with: web products, AI and automation, data and delivery">
