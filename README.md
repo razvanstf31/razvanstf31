@@ -1,40 +1,17 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" width="100%" alt="Razvan Stefaniu, developer, Math and Computer Science at the University of Bucharest">
-</picture>
-
-I build web products and practical AI tools. I care about software that is clear, fast and finished.
+<img src="./assets/banner.svg" width="100%" alt="Razvan Stefaniu, developer in Bucharest">
 
 <br>
 
-### Selected work
+<a href="https://webvektor.ro"><img src="./assets/web-vektor.svg" width="100%" alt="Web Vektor, digital agency"></a>
 
-**[Web Vektor](https://webvektor.ro)**<br>
-Digital agency: websites, online stores, web apps and hosting.<br>
-<sub>Astro · Tailwind · Node · PostgreSQL</sub>
+<a href="https://wardrobe-src.vercel.app"><img src="./assets/ellise.svg" width="100%" alt="Ellise, wardrobe web app"></a>
 
-**[Ellise](https://wardrobe-src.vercel.app)**<br>
-A web app for organizing your clothes and outfits. In progress.<br>
-<sub>React · Next.js · Supabase · Tailwind</sub>
+<a href="https://github.com/frodo233/scam-detector-ro"><img src="./assets/scam-detector.svg" width="100%" alt="Scam Detector RO, offline scam message detector"></a>
 
-**[Scam Detector RO](https://github.com/frodo233/scam-detector-ro)**<br>
-Offline detector for scam messages written in Romanian, with the evidence behind every verdict.<br>
-<sub>Python · TF-IDF · rules</sub>
+<img src="./assets/encore.svg" width="100%" alt="Encore, concert clips edited automatically (Hackstage 2026, private repository)">
 
-**Encore** · Hackstage 2026, team project<br>
-Short, ready-edited concert clips from a festival's multi-camera broadcast.<br>
-<sub>Private repository</sub>
-
-**Editing automation** · with [smn-automatizare](https://github.com/smn-automatizare), in progress<br>
-AI first-cut pipeline for long-form video, with a review panel for Premiere Pro.<br>
-<sub>Private repository</sub>
+<a href="https://github.com/smn-automatizare"><img src="./assets/editing.svg" width="100%" alt="Editing automation with smn-automatizare"></a>
 
 <br>
 
-### Stack
-
-TypeScript · JavaScript · React · Next.js · Node.js · Tailwind · Python · C++ · SQL · Supabase · Git · Vercel
-
-<br>
-
-<sub><a href="https://webvektor.ro">webvektor.ro</a> · <a href="https://github.com/razvanstf31?tab=repositories">all repositories</a></sub>
+<img src="./assets/stack.svg" width="100%" alt="Stack: TypeScript, JavaScript, React, Next.js, Node.js, Tailwind, Python, C++, SQL, Supabase, Git, Vercel">
