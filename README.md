@@ -6,7 +6,7 @@
 
 <a href="https://wardrobe-src.vercel.app"><img src="./assets/ellise.svg" width="100%" alt="Ellise, wardrobe web app"></a>
 
-<a href="https://github.com/razvanstf31/scam-detector-ro"><img src="./assets/scam-detector.svg" width="100%" alt="Scam Detector RO, offline scam message detector"></a>
+<a href="https://github.com/razvanstf31/scam-detector-ro"><img src="./assets/scam-detector.svg" width="100%" alt="Scam Detector RO, offline scam message detector, EESTEC Olympics 14 hackathon"></a>
 
 <img src="./assets/encore.svg" width="100%" alt="Encore, concert clips edited automatically (Hackstage 2026, private repository)">
 
