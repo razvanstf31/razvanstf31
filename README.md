@@ -14,4 +14,4 @@
 
 <br>
 
-<img src="./assets/stack.svg" width="100%" alt="What I work with: web engineering, applied AI, cloud and data">
+<img src="./assets/stack.svg" width="100%" alt="Stack: web engineering, intelligent systems, infrastructure">
