@@ -1,63 +1,40 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="Razvan Stefaniu, developer, Math and Computer Science at the University of Bucharest">
+</picture>
 
-<img src="./assets/banner.svg" alt="Razvan Stefaniu — Developer" width="100%"/>
+I build web products and practical AI tools. I care about software that is clear, fast and finished.
 
-<a href="https://github.com/razvanstf31"><img src="https://img.shields.io/badge/GitHub-razvanstf31-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-<img src="https://komarev.com/ghpvc/?username=razvanstf31&label=Profile%20views&color=8b7bff&style=for-the-badge" alt="Profile views"/>
+<br>
 
-</div>
+### Selected work
 
-<br/>
+**[Web Vektor](https://webvektor.ro)**<br>
+Digital agency: websites, online stores, web apps and hosting.<br>
+<sub>Astro · Tailwind · Node · PostgreSQL</sub>
 
-<div align="center">
-  <img src="./assets/whoami.svg" alt="whoami terminal" width="100%"/>
-</div>
+**[Ellise](https://wardrobe-src.vercel.app)**<br>
+A web app for organizing your clothes and outfits. In progress.<br>
+<sub>React · Next.js · Supabase · Tailwind</sub>
 
-<br/>
+**[Scam Detector RO](https://github.com/frodo233/scam-detector-ro)**<br>
+Offline detector for scam messages written in Romanian, with the evidence behind every verdict.<br>
+<sub>Python · TF-IDF · rules</sub>
 
-## ✨ Featured Projects
+**Encore** · Hackstage 2026, team project<br>
+Short, ready-edited concert clips from a festival's multi-camera broadcast.<br>
+<sub>Private repository</sub>
 
-<div align="center">
-  <a href="https://webvektor.ro" target="_blank">
-    <img src="./assets/project-webvektor.svg" alt="Web Vektor — webvektor.ro" width="100%"/>
-  </a>
-  <br/><br/>
-  <a href="https://wardrobe-src.vercel.app" target="_blank">
-    <img src="./assets/project-ellise.svg" alt="Ellise — live demo on Vercel" width="100%"/>
-  </a>
-</div>
+**Editing automation** · with [smn-automatizare](https://github.com/smn-automatizare), in progress<br>
+AI first-cut pipeline for long-form video, with a review panel for Premiere Pro.<br>
+<sub>Private repository</sub>
 
-<br/>
+<br>
 
-## 🛠️ Tech Stack
+### Stack
 
-<div align="center">
-  <img src="./assets/tech-stack.svg" alt="Tech stack" width="100%"/>
-</div>
+TypeScript · JavaScript · React · Next.js · Node.js · Tailwind · Python · C++ · SQL · Supabase · Git · Vercel
 
-<br/>
+<br>
 
-## 📊 GitHub Activity
-
-<div align="center">
-  <a href="https://github.com/razvanstf31">
-    <img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=razvanstf31&show_icons=true&hide_border=true&bg_color=0d1117&title_color=b69cff&icon_color=5eead4&text_color=c9d1d9&ring_color=8b7bff"/>
-  </a>
-  <a href="https://github.com/razvanstf31">
-    <img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=razvanstf31&layout=compact&hide_border=true&bg_color=0d1117&title_color=b69cff&text_color=c9d1d9"/>
-  </a>
-</div>
-
-<br/>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/razvanstf31/razvanstf31/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/razvanstf31/razvanstf31/output/github-contribution-grid-snake.svg"/>
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/razvanstf31/razvanstf31/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-  </picture>
-</div>
-
-<img src="./assets/footer.svg" alt="footer" width="100%"/>
+<sub><a href="https://webvektor.ro">webvektor.ro</a> · <a href="https://github.com/razvanstf31?tab=repositories">all repositories</a></sub>
